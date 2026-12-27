@@ -1,0 +1,7789 @@
+[
+  {
+    "key": "head-e1",
+    "group": "head",
+    "side": "",
+    "name": "下颌前框",
+    "code": "E1",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.2,
+      1
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-e2",
+    "group": "head",
+    "side": "",
+    "name": "后颈齿轮座",
+    "code": "E2",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.35,
+      -0.9
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-pc1",
+    "group": "head",
+    "side": "",
+    "name": "颈部软胶套",
+    "code": "PC1",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -2,
+      0
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-e3",
+    "group": "head",
+    "side": "",
+    "name": "联动齿轮",
+    "code": "E3",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      1.3,
+      -0.4
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-e8",
+    "group": "head",
+    "side": "",
+    "name": "独眼下托架",
+    "code": "E8",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -0.62,
+      1.9
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-e11",
+    "group": "head",
+    "side": "",
+    "name": "独眼旋转架",
+    "code": "E11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.7,
+      0.33,
+      1.5
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°，独眼相对转角为其 55%",
+    "markings": []
+  },
+  {
+    "key": "head-a6",
+    "group": "head",
+    "side": "",
+    "name": "独眼镜片",
+    "code": "A6",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.4,
+      2.25
+    ],
+    "joint": "E11 前端，透明镜片上贴粉色标记 え",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°，独眼相对转角为其 55%",
+    "markings": [
+      "独眼标记 え"
+    ]
+  },
+  {
+    "key": "head-a5",
+    "group": "head",
+    "side": "",
+    "name": "传感器透明罩",
+    "code": "A5",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.16,
+      1.36
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-e9",
+    "group": "head",
+    "side": "",
+    "name": "颅顶内构",
+    "code": "E9",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      1.91,
+      0
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c8",
+    "group": "head",
+    "side": "",
+    "name": "头盔前甲",
+    "code": "C8",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.75,
+      1.14
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "head-c9",
+    "group": "head",
+    "side": "",
+    "name": "头盔后甲",
+    "code": "C9",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.75,
+      -1.37
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c17",
+    "group": "head",
+    "side": "",
+    "name": "口鼻整流罩",
+    "code": "C17",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -0.6,
+      2.53
+    ],
+    "joint": "先插入 C18，再沿 E8 前端导管套入。凹入式进气道留在 E8 上",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "head-c18",
+    "group": "head",
+    "side": "",
+    "name": "鼻侧管座",
+    "code": "C18",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.3,
+      2.55
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c16",
+    "group": "head",
+    "side": "",
+    "name": "后脑管接头",
+    "code": "C16",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.06,
+      -1.92
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-i4",
+    "group": "head",
+    "side": "右",
+    "name": "动力管芯",
+    "code": "I4",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.2,
+      -0.5,
+      0.2
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 01",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.2763315097206536,
+      -0.5024706414499757,
+      0.20395373184525728
+    ],
+    "joint": "穿套于 I4，第 1 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-2",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 02",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.428111271305592,
+      -0.5015905625148036,
+      0.20030349035500689
+    ],
+    "joint": "穿套于 I4，第 2 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-3",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 03",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.5464515926018936,
+      -0.45742897916317715,
+      0.1172397045229327
+    ],
+    "joint": "穿套于 I4，第 3 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-4",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 04",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.6170357330919076,
+      -0.4031753800675795,
+      -0.005968189316825134
+    ],
+    "joint": "穿套于 I4，第 4 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-5",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 05",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.6383691331535792,
+      -0.35428744507778476,
+      -0.1491057928902913
+    ],
+    "joint": "穿套于 I4，第 5 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-6",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 06",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.6412621760128914,
+      -0.3076867417261271,
+      -0.2948505830306293
+    ],
+    "joint": "穿套于 I4，第 6 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-7",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 07",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.6440329722637117,
+      -0.2591230895868889,
+      -0.43992369348550703
+    ],
+    "joint": "穿套于 I4，第 7 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-8",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 08",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.642161669814386,
+      -0.2086494571872355,
+      -0.5843440729384497
+    ],
+    "joint": "穿套于 I4，第 8 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-9",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 09",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.6177385886435625,
+      -0.17217802863684706,
+      -0.7304113491191302
+    ],
+    "joint": "穿套于 I4，第 9 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-10",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 10",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.560923972499271,
+      -0.16217624133693898,
+      -0.8717584295707757
+    ],
+    "joint": "穿套于 I4，第 10 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-11",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 11",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.4740378490678567,
+      -0.17154681573598107,
+      -0.9966565411156785
+    ],
+    "joint": "穿套于 I4，第 11 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-12",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 12",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.3550353625011482,
+      -0.2001697913917997,
+      -1.0871459535277423
+    ],
+    "joint": "穿套于 I4，第 12 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c12-13",
+    "group": "head",
+    "side": "右",
+    "name": "动力管套 13",
+    "code": "C12",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.2075551882231623,
+      -0.2168482102766811,
+      -1.1203971886338706
+    ],
+    "joint": "穿套于 I4，第 13 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-i5",
+    "group": "head",
+    "side": "左",
+    "name": "动力管芯",
+    "code": "I5",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.2,
+      -0.5,
+      0.2
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "inside": true,
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 01",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.2763315097206536,
+      -0.5024706414499757,
+      0.20395373184525728
+    ],
+    "joint": "穿套于 I5，第 1 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-2",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 02",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.428111271305592,
+      -0.5015905625148036,
+      0.20030349035500689
+    ],
+    "joint": "穿套于 I5，第 2 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-3",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 03",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.5464515926018936,
+      -0.45742897916317715,
+      0.1172397045229327
+    ],
+    "joint": "穿套于 I5，第 3 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-4",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 04",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.6170357330919076,
+      -0.4031753800675795,
+      -0.005968189316825134
+    ],
+    "joint": "穿套于 I5，第 4 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-5",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 05",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.6383691331535792,
+      -0.35428744507778476,
+      -0.1491057928902913
+    ],
+    "joint": "穿套于 I5，第 5 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-6",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 06",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.6412621760128914,
+      -0.3076867417261271,
+      -0.2948505830306293
+    ],
+    "joint": "穿套于 I5，第 6 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-7",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 07",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.6440329722637117,
+      -0.2591230895868889,
+      -0.43992369348550703
+    ],
+    "joint": "穿套于 I5，第 7 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-8",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 08",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.642161669814386,
+      -0.2086494571872355,
+      -0.5843440729384497
+    ],
+    "joint": "穿套于 I5，第 8 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-9",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 09",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.6177385886435625,
+      -0.17217802863684706,
+      -0.7304113491191302
+    ],
+    "joint": "穿套于 I5，第 9 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-10",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 10",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.560923972499271,
+      -0.16217624133693898,
+      -0.8717584295707757
+    ],
+    "joint": "穿套于 I5，第 10 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-11",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 11",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.4740378490678567,
+      -0.17154681573598107,
+      -0.9966565411156785
+    ],
+    "joint": "穿套于 I5，第 11 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-12",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 12",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.3550353625011482,
+      -0.2001697913917997,
+      -1.0871459535277423
+    ],
+    "joint": "穿套于 I5，第 12 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c11-13",
+    "group": "head",
+    "side": "左",
+    "name": "动力管套 13",
+    "code": "C11",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.2075551882231623,
+      -0.2168482102766811,
+      -1.1203971886338706
+    ],
+    "joint": "穿套于 I5，第 13 / 13 节",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": []
+  },
+  {
+    "key": "head-c7",
+    "group": "head",
+    "side": "",
+    "name": "指挥官天线",
+    "code": "C7",
+    "qty": 1,
+    "step": 2,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      2.23,
+      1.19
+    ],
+    "joint": "颈部插销与 PC1，转头时齿轮带动独眼",
+    "estimatedMotion": "颈部 ±28°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "body-e32",
+    "group": "body",
+    "side": "",
+    "name": "腹部前框",
+    "code": "E32",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -0.8,
+      -1.25,
+      0.47
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e33",
+    "group": "body",
+    "side": "",
+    "name": "腹部后框",
+    "code": "E33",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0.75,
+      -1.25,
+      -0.49
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e31",
+    "group": "body",
+    "side": "",
+    "name": "腰椎托座",
+    "code": "E31",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      -2.08,
+      0
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-pc8",
+    "group": "body",
+    "side": "",
+    "name": "腰部胶套",
+    "code": "PC8",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      -2.71,
+      0
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e27",
+    "group": "body",
+    "side": "",
+    "name": "胸部后框",
+    "code": "E27",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      0.02,
+      -1.33
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": [
+      "印刷页 19 · 转印 R · ZEONIC · 卸下背包可见"
+    ],
+    "transfer": [
+      "R"
+    ],
+    "markingPage": 19,
+    "inscription": "ZEONIC · 卸下背包可见"
+  },
+  {
+    "key": "body-pc10",
+    "group": "body",
+    "side": "右",
+    "name": "背包固定扣",
+    "code": "PC10",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -1.5,
+      0,
+      -2.05
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-pc11",
+    "group": "body",
+    "side": "左",
+    "name": "背包固定扣",
+    "code": "PC11",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      1.5,
+      0,
+      -2.05
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e28",
+    "group": "body",
+    "side": "",
+    "name": "胸腔前框",
+    "code": "E28",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      0.35,
+      0.79
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e30",
+    "group": "body",
+    "side": "",
+    "name": "座舱与仪表台",
+    "code": "E30",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      -0.214,
+      1.77
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-c10",
+    "group": "body",
+    "side": "",
+    "name": "坐姿驾驶员",
+    "code": "C10",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      0.8,
+      2.28
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e22",
+    "group": "body",
+    "side": "右",
+    "name": "肩部伸缩轴",
+    "code": "E22",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -2.05,
+      0.59,
+      0.03
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e24",
+    "group": "body",
+    "side": "右",
+    "name": "肩轴摇臂",
+    "code": "E24",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -1.61,
+      0.16,
+      -0.94
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e26",
+    "group": "body",
+    "side": "右",
+    "name": "肩轴连杆",
+    "code": "E26",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -2.03,
+      0.66,
+      0.95
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e23",
+    "group": "body",
+    "side": "左",
+    "name": "肩部伸缩轴",
+    "code": "E23",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      2.05,
+      0.59,
+      0.03
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e25",
+    "group": "body",
+    "side": "左",
+    "name": "肩轴摇臂",
+    "code": "E25",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      1.61,
+      0.16,
+      -0.94
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e26-2",
+    "group": "body",
+    "side": "左",
+    "name": "肩轴连杆",
+    "code": "E26",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      2.03,
+      0.66,
+      0.95
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-e29",
+    "group": "body",
+    "side": "",
+    "name": "锁骨与颈环",
+    "code": "E29",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      1.64,
+      -0.17
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "body-b12",
+    "group": "body",
+    "side": "",
+    "name": "下胸围甲",
+    "code": "B12",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      -1.63,
+      0.83
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "markings": []
+  },
+  {
+    "key": "body-b11",
+    "group": "body",
+    "side": "",
+    "name": "双窗驾驶舱盖",
+    "code": "B11",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      0.23,
+      2.657
+    ],
+    "joint": "与 A13 同轴上翻，缩入 A17 下方",
+    "estimatedMotion": "舱盖 0–48°",
+    "markings": []
+  },
+  {
+    "key": "body-a13",
+    "group": "body",
+    "side": "",
+    "name": "透明橙舷窗",
+    "code": "A13",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      -0.18,
+      2.047
+    ],
+    "joint": "B11 内侧，一体双窗透明件",
+    "estimatedMotion": "舱盖 0–48°",
+    "markings": []
+  },
+  {
+    "key": "body-a17",
+    "group": "body",
+    "side": "",
+    "name": "弧形胸甲",
+    "code": "A17",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      1.13,
+      1.94
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "markings": [
+      "印刷页 19 · 转印 F · I · Q · GOUF MS-07B · RAMBA RAL · PRINCIPALITY OF ZEON"
+    ],
+    "transfer": [
+      "F",
+      "I",
+      "Q"
+    ],
+    "markingPage": 19,
+    "inscription": "GOUF MS-07B · RAMBA RAL · PRINCIPALITY OF ZEON"
+  },
+  {
+    "key": "body-b13",
+    "group": "body",
+    "side": "右",
+    "name": "胸部侧甲",
+    "code": "B13",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -1.86,
+      0.17,
+      0.38
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "body-b14",
+    "group": "body",
+    "side": "左",
+    "name": "胸部侧甲",
+    "code": "B14",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      1.86,
+      0.17,
+      0.38
+    ],
+    "joint": "胸部框架与肩轴卡接，底部连接腰部球头",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "pack-a7",
+    "group": "pack",
+    "side": "",
+    "name": "推进器内框",
+    "code": "A7",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      0.44,
+      1.22
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a4",
+    "group": "pack",
+    "side": "右",
+    "name": "动力管插座",
+    "code": "A4",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      -1.22,
+      0.32,
+      0.042
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a8",
+    "group": "pack",
+    "side": "右",
+    "name": "推进喷口",
+    "code": "A8",
+    "qty": 1,
+    "step": 1,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.76,
+      -1.88,
+      -0.764
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a3",
+    "group": "pack",
+    "side": "左",
+    "name": "动力管插座",
+    "code": "A3",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      1.22,
+      0.32,
+      0.042
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a8-2",
+    "group": "pack",
+    "side": "左",
+    "name": "推进喷口",
+    "code": "A8",
+    "qty": 1,
+    "step": 1,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.76,
+      -1.88,
+      -0.764
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a11",
+    "group": "pack",
+    "side": "",
+    "name": "顶部横梁",
+    "code": "A11",
+    "qty": 1,
+    "step": 1,
+    "page": 4,
+    "print": 7,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=4",
+    "dir": [
+      0,
+      1.374,
+      0.271
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "pack-a2",
+    "group": "pack",
+    "side": "",
+    "name": "背包上罩",
+    "code": "A2",
+    "qty": 1,
+    "step": 1,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      1.16,
+      -1.115
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "markings": [
+      "印刷页 19 · 转印 L · MS-07B · PRINCIPALITY OF ZEON",
+      "Dalong m120 贴标示例"
+    ],
+    "transfer": [
+      "L"
+    ],
+    "markingPage": 19,
+    "inscription": "MS-07B · PRINCIPALITY OF ZEON"
+  },
+  {
+    "key": "pack-a1",
+    "group": "pack",
+    "side": "",
+    "name": "背包下罩",
+    "code": "A1",
+    "qty": 1,
+    "step": 1,
+    "page": 5,
+    "print": 8,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.12,
+      -1.234
+    ],
+    "joint": "A7 对准背框两个软胶扣，喷口朝下",
+    "markings": [
+      "印刷页 19 · 转印 M · 白色徽记"
+    ],
+    "transfer": [
+      "M"
+    ],
+    "markingPage": 19,
+    "inscription": "白色徽记"
+  },
+  {
+    "key": "waist-e6",
+    "group": "waist",
+    "side": "",
+    "name": "骨盆前框",
+    "code": "E6",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0.1,
+      1.35
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e7",
+    "group": "waist",
+    "side": "",
+    "name": "骨盆后框",
+    "code": "E7",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0,
+      -1.19
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-pc7",
+    "group": "waist",
+    "side": "",
+    "name": "髋轴胶套",
+    "code": "PC7",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.2,
+      -0.76,
+      0
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e18",
+    "group": "waist",
+    "side": "",
+    "name": "前中甲固定芯",
+    "code": "E18",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0.22,
+      1.87
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-b7",
+    "group": "waist",
+    "side": "",
+    "name": "裆部护盖",
+    "code": "B7",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -1.17,
+      1.53
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-e5",
+    "group": "waist",
+    "side": "",
+    "name": "管路支座",
+    "code": "E5",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0.855,
+      1.114
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-d1",
+    "group": "waist",
+    "side": "右",
+    "name": "前腰管扣",
+    "code": "D1",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.26,
+      0.7,
+      1.238
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-d1-2",
+    "group": "waist",
+    "side": "左",
+    "name": "前腰管扣",
+    "code": "D1",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.26,
+      0.7,
+      1.238
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-b9",
+    "group": "waist",
+    "side": "",
+    "name": "前裙上缘",
+    "code": "B9",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.76,
+      0.866
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-b6",
+    "group": "waist",
+    "side": "",
+    "name": "前裙中央甲",
+    "code": "B6",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.632,
+      2.571
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-e4",
+    "group": "waist",
+    "side": "",
+    "name": "前裙横梁",
+    "code": "E4",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.81,
+      0.025
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e12",
+    "group": "waist",
+    "side": "右",
+    "name": "前裙球头",
+    "code": "E12",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.455,
+      1.73,
+      0
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e13",
+    "group": "waist",
+    "side": "左",
+    "name": "前裙球头",
+    "code": "E13",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.455,
+      1.73,
+      0
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e16",
+    "group": "waist",
+    "side": "",
+    "name": "后裙甲衬板",
+    "code": "E16",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.1,
+      -1.559
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e19",
+    "group": "waist",
+    "side": "",
+    "name": "后裙锁定轴",
+    "code": "E19",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0.97,
+      -1.747
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-e17",
+    "group": "waist",
+    "side": "",
+    "name": "后裙双球头",
+    "code": "E17",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.527,
+      -0.604
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-b10",
+    "group": "waist",
+    "side": "",
+    "name": "后裙中央甲",
+    "code": "B10",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.538,
+      -2.044
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "waist-b8",
+    "group": "waist",
+    "side": "",
+    "name": "后裙检修盖",
+    "code": "B8",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      0.387,
+      -2.643
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": []
+  },
+  {
+    "key": "waist-e15",
+    "group": "waist",
+    "side": "右",
+    "name": "侧裙支臂",
+    "code": "E15",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.284,
+      0.443,
+      -0.884
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-b1",
+    "group": "waist",
+    "side": "右",
+    "name": "侧裙弧甲",
+    "code": "B1",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -2.011,
+      0.022,
+      -0.28
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "waist-b3",
+    "group": "waist",
+    "side": "右",
+    "name": "前裙活动甲",
+    "code": "B3",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.448,
+      -0.826,
+      1.88
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "waist-i3",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管芯",
+    "code": "I3",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.231,
+      1.21,
+      0.176
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-c20",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 01",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.319663762486461,
+      1.2442247994121307,
+      0.21357404242703265
+    ],
+    "joint": "穿套于 I3，第 1 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-2",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 02",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.4999167684414634,
+      1.3210747750757703,
+      0.26306162626650637
+    ],
+    "joint": "穿套于 I3，第 2 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-3",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 03",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.6674799627476962,
+      1.4190553156350885,
+      0.202259891771778
+    ],
+    "joint": "穿套于 I3，第 3 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-4",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 04",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.8152458294931164,
+      1.5209039400630642,
+      0.10430294240802523
+    ],
+    "joint": "穿套于 I3，第 4 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-5",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 05",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.9465831974962042,
+      1.63569653172893,
+      -0.0021083691442434493
+    ],
+    "joint": "穿套于 I3，第 5 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-6",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 06",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.0519120233576102,
+      1.7415868445404732,
+      -0.14003765862341216
+    ],
+    "joint": "穿套于 I3，第 6 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-7",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 07",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.097779999129408,
+      1.781180233516795,
+      -0.33326682536486113
+    ],
+    "joint": "穿套于 I3，第 7 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-8",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 08",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.1133642653263216,
+      1.7917782123768835,
+      -0.5368490118876368
+    ],
+    "joint": "穿套于 I3，第 8 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-9",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 09",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.1205656314713686,
+      1.7793619103086984,
+      -0.7408325284110282
+    ],
+    "joint": "穿套于 I3，第 9 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-10",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 10",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.1159570701393413,
+      1.7813984867211055,
+      -0.9449630386719694
+    ],
+    "joint": "穿套于 I3，第 10 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-11",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 11",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.095988740227059,
+      1.8471383428504558,
+      -1.1361538112500071
+    ],
+    "joint": "穿套于 I3，第 11 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-12",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 12",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.0665624452161047,
+      1.9612946315223914,
+      -1.3029506434558409
+    ],
+    "joint": "穿套于 I3，第 12 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-13",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 13",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -2.016217558892159,
+      2.0956193519646216,
+      -1.4482593277296651
+    ],
+    "joint": "穿套于 I3，第 13 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-14",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 14",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.9184184229541286,
+      2.2381022293293187,
+      -1.5546679049011656
+    ],
+    "joint": "穿套于 I3，第 14 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c20-15",
+    "group": "waist",
+    "side": "右",
+    "name": "动力管套 15",
+    "code": "C20",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.7872330113398156,
+      2.3832988784306157,
+      -1.6137959549715013
+    ],
+    "joint": "穿套于 I3，第 15 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-e14",
+    "group": "waist",
+    "side": "左",
+    "name": "侧裙支臂",
+    "code": "E14",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.284,
+      0.443,
+      -0.884
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-b2",
+    "group": "waist",
+    "side": "左",
+    "name": "侧裙弧甲",
+    "code": "B2",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      2.011,
+      0.022,
+      -0.28
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "waist-b4",
+    "group": "waist",
+    "side": "左",
+    "name": "前裙活动甲",
+    "code": "B4",
+    "qty": 1,
+    "step": 6,
+    "page": 7,
+    "print": 13,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.448,
+      -0.826,
+      1.88
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "waist-i2",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管芯",
+    "code": "I2",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.231,
+      1.21,
+      0.176
+    ],
+    "joint": "上接腰球头，下接左右髋座，侧裙由球头固定",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "waist-c19",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 01",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.319663762486461,
+      1.2442247994121307,
+      0.21357404242703265
+    ],
+    "joint": "穿套于 I2，第 1 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-2",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 02",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.4999167684414634,
+      1.3210747750757703,
+      0.26306162626650637
+    ],
+    "joint": "穿套于 I2，第 2 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-3",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 03",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.6674799627476962,
+      1.4190553156350885,
+      0.202259891771778
+    ],
+    "joint": "穿套于 I2，第 3 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-4",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 04",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.8152458294931164,
+      1.5209039400630642,
+      0.10430294240802523
+    ],
+    "joint": "穿套于 I2，第 4 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-5",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 05",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.9465831974962042,
+      1.63569653172893,
+      -0.0021083691442434493
+    ],
+    "joint": "穿套于 I2，第 5 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-6",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 06",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.0519120233576102,
+      1.7415868445404732,
+      -0.14003765862341216
+    ],
+    "joint": "穿套于 I2，第 6 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-7",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 07",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.097779999129408,
+      1.781180233516795,
+      -0.33326682536486113
+    ],
+    "joint": "穿套于 I2，第 7 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-8",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 08",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.1133642653263216,
+      1.7917782123768835,
+      -0.5368490118876368
+    ],
+    "joint": "穿套于 I2，第 8 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-9",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 09",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.1205656314713686,
+      1.7793619103086984,
+      -0.7408325284110282
+    ],
+    "joint": "穿套于 I2，第 9 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-10",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 10",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.1159570701393413,
+      1.7813984867211055,
+      -0.9449630386719694
+    ],
+    "joint": "穿套于 I2，第 10 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-11",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 11",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.095988740227059,
+      1.8471383428504558,
+      -1.1361538112500071
+    ],
+    "joint": "穿套于 I2，第 11 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-12",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 12",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.0665624452161047,
+      1.9612946315223914,
+      -1.3029506434558409
+    ],
+    "joint": "穿套于 I2，第 12 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-13",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 13",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      2.016217558892159,
+      2.0956193519646216,
+      -1.4482593277296651
+    ],
+    "joint": "穿套于 I2，第 13 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-14",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 14",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.9184184229541286,
+      2.2381022293293187,
+      -1.5546679049011656
+    ],
+    "joint": "穿套于 I2，第 14 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "waist-c19-15",
+    "group": "waist",
+    "side": "左",
+    "name": "动力管套 15",
+    "code": "C19",
+    "qty": 1,
+    "step": 7,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.7872330113398156,
+      2.3832988784306157,
+      -1.6137959549715013
+    ],
+    "joint": "穿套于 I2，第 15 / 15 节",
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-e20",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "肩甲内衬",
+    "code": "E20",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.907,
+      -0.588,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-f3",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "肩球套筒",
+    "code": "F3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -1.35,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-c13",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "弧面肩甲",
+    "code": "C13",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.215,
+      0.814,
+      0.114
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": [
+      "印刷页 19 · 转印 D · G · H · 双折线肩章与前后分段圆弧",
+      "Dalong m120 贴标示例"
+    ],
+    "transfer": [
+      "D",
+      "G",
+      "H"
+    ],
+    "markingPage": 19,
+    "inscription": "双折线肩章与前后分段圆弧"
+  },
+  {
+    "key": "shoulder-r-d3",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "后肩锥",
+    "code": "D3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.706,
+      0.091,
+      -2.016
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-d3-2",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "前肩锥",
+    "code": "D3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.706,
+      0.091,
+      2.016
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-d2",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "弯角基座",
+    "code": "D2",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.932,
+      1.462,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-r-c1",
+    "group": "shoulder-r",
+    "side": "右",
+    "name": "弯角尖端",
+    "code": "C1",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.631,
+      2.724,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-g13",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩关节盒",
+    "code": "G13",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      1.437,
+      -0.334
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-pc15",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩轴衬套",
+    "code": "PC15",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.565,
+      0.801,
+      0.186
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-g34",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩甲球头",
+    "code": "G34",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      1.776,
+      0.141
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-g40",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩轴侧盖",
+    "code": "G40",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.411,
+      1.178,
+      -1.177
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-g39",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩轴侧盖",
+    "code": "G39",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.411,
+      1.178,
+      1.177
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-f2",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肘关节上座",
+    "code": "F2",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.139,
+      0.443,
+      0.242
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-f4",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肘关节活动杆",
+    "code": "F4",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.595,
+      0.42,
+      -1.283
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-f5",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肘关节下座",
+    "code": "F5",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.807,
+      0.006,
+      0.704
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g15",
+    "group": "arm-r",
+    "side": "右",
+    "name": "双轴肘板",
+    "code": "G15",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.54,
+      0.616,
+      -0.287
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-g14",
+    "group": "arm-r",
+    "side": "右",
+    "name": "双轴肘板",
+    "code": "G14",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.54,
+      0.616,
+      -0.287
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-pc14",
+    "group": "arm-r",
+    "side": "右",
+    "name": "上臂旋转接头",
+    "code": "PC14",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.633,
+      0.788,
+      -0.808
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-e21",
+    "group": "arm-r",
+    "side": "右",
+    "name": "上臂芯",
+    "code": "E21",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.313,
+      0.818,
+      0.779
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-r-f6",
+    "group": "arm-r",
+    "side": "右",
+    "name": "前臂骨架",
+    "code": "F6",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -0.604,
+      -0.433
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-f1",
+    "group": "arm-r",
+    "side": "右",
+    "name": "热能鞭内支座",
+    "code": "F1",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.56,
+      -0.771,
+      0.803
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-c2",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肩部方甲",
+    "code": "C2",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.954,
+      1.586,
+      0.08
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": []
+  },
+  {
+    "key": "arm-r-d9",
+    "group": "arm-r",
+    "side": "右",
+    "name": "上臂后甲",
+    "code": "D9",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.224,
+      0.631,
+      -1.548
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意",
+      "Dalong m120 贴标示例"
+    ]
+  },
+  {
+    "key": "arm-r-d8",
+    "group": "arm-r",
+    "side": "右",
+    "name": "上臂前甲",
+    "code": "D8",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.224,
+      0.631,
+      1.548
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意",
+      "Dalong m120 贴标示例"
+    ]
+  },
+  {
+    "key": "arm-r-d4",
+    "group": "arm-r",
+    "side": "右",
+    "name": "肘部圆盖",
+    "code": "D4",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.995,
+      0.158,
+      -0.041
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-d12",
+    "group": "arm-r",
+    "side": "右",
+    "name": "前臂内甲",
+    "code": "D12",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.811,
+      -0.642,
+      -0.178
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 P · 10 · 前臂背面的半幅数字"
+    ],
+    "transfer": [
+      "P"
+    ],
+    "markingPage": 19,
+    "inscription": "10 · 前臂背面的半幅数字"
+  },
+  {
+    "key": "arm-r-d13",
+    "group": "arm-r",
+    "side": "右",
+    "name": "前臂外甲",
+    "code": "D13",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.811,
+      -0.642,
+      -0.178
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 P · 10 · 前臂背面的半幅数字"
+    ],
+    "transfer": [
+      "P"
+    ],
+    "markingPage": 19,
+    "inscription": "10 · 前臂背面的半幅数字"
+  },
+  {
+    "key": "arm-r-d14",
+    "group": "arm-r",
+    "side": "右",
+    "name": "前臂腕甲",
+    "code": "D14",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.04,
+      -0.692,
+      1.245
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-pc6",
+    "group": "arm-r",
+    "side": "右",
+    "name": "手腕胶套",
+    "code": "PC6",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.026,
+      -1.467,
+      0.169
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-d10",
+    "group": "arm-r",
+    "side": "右",
+    "name": "热能鞭导槽",
+    "code": "D10",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -0.39,
+      1.811
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-i6",
+    "group": "arm-r",
+    "side": "右",
+    "name": "热能鞭接头",
+    "code": "I6",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -1.645,
+      1.254
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-d11",
+    "group": "arm-r",
+    "side": "右",
+    "name": "前臂封盖",
+    "code": "D11",
+    "qty": 1,
+    "step": 9,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -0.081,
+      -0.48,
+      1.644
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-g8",
+    "group": "arm-r",
+    "side": "右",
+    "name": "腕部球头",
+    "code": "G8",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -2.11,
+      -0.165
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g24",
+    "group": "arm-r",
+    "side": "右",
+    "name": "腕部垫片",
+    "code": "G24",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -1.27,
+      -0.256
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g12",
+    "group": "arm-r",
+    "side": "右",
+    "name": "手掌骨架",
+    "code": "G12",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.019,
+      -2.252,
+      0.242
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-c3",
+    "group": "arm-r",
+    "side": "右",
+    "name": "手背护甲",
+    "code": "C3",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.042,
+      -2.272,
+      0.061
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": false,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-r-g6",
+    "group": "arm-r",
+    "side": "右",
+    "name": "拇指",
+    "code": "G6",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.016,
+      -1.869,
+      0.81
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g3",
+    "group": "arm-r",
+    "side": "右",
+    "name": "食指根节",
+    "code": "G3",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.195,
+      -2.633,
+      0.989
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g5",
+    "group": "arm-r",
+    "side": "右",
+    "name": "食指末节",
+    "code": "G5",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.671,
+      -3.17,
+      1.038
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g10",
+    "group": "arm-r",
+    "side": "右",
+    "name": "三指根节",
+    "code": "G10",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.195,
+      -2.633,
+      -0.849
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g5-2",
+    "group": "arm-r",
+    "side": "右",
+    "name": "中指末节",
+    "code": "G5",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.671,
+      -3.17,
+      0.3430000000000001
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g5-3",
+    "group": "arm-r",
+    "side": "右",
+    "name": "无名指末节",
+    "code": "G5",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.671,
+      -3.17,
+      -0.35199999999999987
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-r-g5-4",
+    "group": "arm-r",
+    "side": "右",
+    "name": "小指末节",
+    "code": "G5",
+    "qty": 1,
+    "step": 9,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.671,
+      -3.17,
+      -1.047
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-e20",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "肩甲内衬",
+    "code": "E20",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.907,
+      -0.588,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-f3",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "肩球套筒",
+    "code": "F3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -1.35,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-c13",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "弧面肩甲",
+    "code": "C13",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.215,
+      0.814,
+      0.114
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": [
+      "印刷页 19 · 转印 D · G · H · 双折线肩章与前后分段圆弧",
+      "Dalong m120 贴标示例"
+    ],
+    "transfer": [
+      "D",
+      "G",
+      "H"
+    ],
+    "markingPage": 19,
+    "inscription": "双折线肩章与前后分段圆弧"
+  },
+  {
+    "key": "shoulder-l-d3",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "后肩锥",
+    "code": "D3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.706,
+      0.091,
+      -2.016
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-d3-2",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "前肩锥",
+    "code": "D3",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.706,
+      0.091,
+      2.016
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-d2",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "弯角基座",
+    "code": "D2",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.932,
+      1.462,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": []
+  },
+  {
+    "key": "shoulder-l-c1",
+    "group": "shoulder-l",
+    "side": "左",
+    "name": "弯角尖端",
+    "code": "C1",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.631,
+      2.724,
+      0
+    ],
+    "joint": "E20 内衬中心的 F3 套筒扣合肩球头",
+    "inside": false,
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-g13",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩关节盒",
+    "code": "G13",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      1.437,
+      -0.334
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-pc15",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩轴衬套",
+    "code": "PC15",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.565,
+      0.801,
+      0.186
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-g34",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩甲球头",
+    "code": "G34",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      1.776,
+      0.141
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-g36",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩轴侧盖",
+    "code": "G36",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.411,
+      1.178,
+      -1.177
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-g35",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩轴侧盖",
+    "code": "G35",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 14,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.411,
+      1.178,
+      1.177
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-f2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肘关节上座",
+    "code": "F2",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.139,
+      0.443,
+      0.242
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-f4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肘关节活动杆",
+    "code": "F4",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.595,
+      0.42,
+      -1.283
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-f5",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肘关节下座",
+    "code": "F5",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -0.807,
+      0.006,
+      0.704
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g16",
+    "group": "arm-l",
+    "side": "左",
+    "name": "双轴肘板",
+    "code": "G16",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      -1.54,
+      0.616,
+      -0.287
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-g17",
+    "group": "arm-l",
+    "side": "左",
+    "name": "双轴肘板",
+    "code": "G17",
+    "qty": 1,
+    "step": 8,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.54,
+      0.616,
+      -0.287
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-pc14",
+    "group": "arm-l",
+    "side": "左",
+    "name": "上臂旋转接头",
+    "code": "PC14",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.633,
+      0.788,
+      -0.808
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-e21",
+    "group": "arm-l",
+    "side": "左",
+    "name": "上臂芯",
+    "code": "E21",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.313,
+      0.818,
+      0.779
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "arm-l-f6",
+    "group": "arm-l",
+    "side": "左",
+    "name": "前臂骨架",
+    "code": "F6",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0,
+      -0.604,
+      -0.433
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-c2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肩部方甲",
+    "code": "C2",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.954,
+      1.586,
+      0.08
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": []
+  },
+  {
+    "key": "arm-l-d9",
+    "group": "arm-l",
+    "side": "左",
+    "name": "上臂后甲",
+    "code": "D9",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.224,
+      0.631,
+      -1.548
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意",
+      "Dalong m120 贴标示例"
+    ]
+  },
+  {
+    "key": "arm-l-d8",
+    "group": "arm-l",
+    "side": "左",
+    "name": "上臂前甲",
+    "code": "D8",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      0.224,
+      0.631,
+      1.548
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意",
+      "Dalong m120 贴标示例"
+    ]
+  },
+  {
+    "key": "arm-l-d4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "肘部圆盖",
+    "code": "D4",
+    "qty": 1,
+    "step": 10,
+    "page": 8,
+    "print": 15,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=8",
+    "dir": [
+      1.995,
+      0.158,
+      -0.041
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-d12",
+    "group": "arm-l",
+    "side": "左",
+    "name": "前臂内甲",
+    "code": "D12",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.811,
+      -0.642,
+      -0.178
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 P · 10 · 前臂背面的半幅数字"
+    ],
+    "transfer": [
+      "P"
+    ],
+    "markingPage": 19,
+    "inscription": "10 · 前臂背面的半幅数字"
+  },
+  {
+    "key": "arm-l-d13",
+    "group": "arm-l",
+    "side": "左",
+    "name": "前臂外甲",
+    "code": "D13",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      1.811,
+      -0.642,
+      -0.178
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 P · 10 · 前臂背面的半幅数字"
+    ],
+    "transfer": [
+      "P"
+    ],
+    "markingPage": 19,
+    "inscription": "10 · 前臂背面的半幅数字"
+  },
+  {
+    "key": "arm-l-d14",
+    "group": "arm-l",
+    "side": "左",
+    "name": "前臂腕甲",
+    "code": "D14",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.04,
+      -0.692,
+      1.245
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-pc6",
+    "group": "arm-l",
+    "side": "左",
+    "name": "手腕胶套",
+    "code": "PC6",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.026,
+      -1.467,
+      0.169
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-d11",
+    "group": "arm-l",
+    "side": "左",
+    "name": "前臂封盖",
+    "code": "D11",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.081,
+      -0.48,
+      1.644
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-g8",
+    "group": "arm-l",
+    "side": "左",
+    "name": "腕部球头",
+    "code": "G8",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -2.11,
+      -0.165
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g24",
+    "group": "arm-l",
+    "side": "左",
+    "name": "腕部垫片",
+    "code": "G24",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -1.27,
+      -0.256
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g11",
+    "group": "arm-l",
+    "side": "左",
+    "name": "手掌骨架",
+    "code": "G11",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      0.019,
+      -2.252,
+      0.242
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-c4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "手背护甲",
+    "code": "C4",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      1.042,
+      -2.272,
+      0.061
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": false,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-g7",
+    "group": "arm-l",
+    "side": "左",
+    "name": "拇指",
+    "code": "G7",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -1.016,
+      -1.869,
+      0.81
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "食指根节",
+    "code": "G2",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      0.195,
+      -2.633,
+      0.989
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "食指末节",
+    "code": "G4",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -0.671,
+      -3.17,
+      1.038
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g9",
+    "group": "arm-l",
+    "side": "左",
+    "name": "三指根节",
+    "code": "G9",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      0.195,
+      -2.633,
+      -0.849
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g4-2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "中指末节",
+    "code": "G4",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -0.671,
+      -3.17,
+      0.3430000000000001
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g4-3",
+    "group": "arm-l",
+    "side": "左",
+    "name": "无名指末节",
+    "code": "G4",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -0.671,
+      -3.17,
+      -0.35199999999999987
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-g4-4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "小指末节",
+    "code": "G4",
+    "qty": 1,
+    "step": 10,
+    "page": 10,
+    "print": 18,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=10",
+    "dir": [
+      -0.671,
+      -3.17,
+      -1.047
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "a",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j6",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮掌座",
+    "code": "J6",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -1.811,
+      0.02
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j5",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮掌甲",
+    "code": "J5",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      1.077,
+      -1.969,
+      0
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-j3",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮根节 1",
+    "code": "J3",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.19,
+      -2.571,
+      1.175
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮炮管 1",
+    "code": "J4",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.642,
+      -3.149,
+      1.175
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-j3-2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮根节 2",
+    "code": "J3",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.19,
+      -2.571,
+      0.43200000000000005
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j4-2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮炮管 2",
+    "code": "J4",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.642,
+      -3.149,
+      0.43200000000000005
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-j3-3",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮根节 3",
+    "code": "J3",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.19,
+      -2.571,
+      -0.31099999999999994
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j4-3",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮炮管 3",
+    "code": "J4",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.642,
+      -3.149,
+      -0.31099999999999994
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-j3-4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮根节 4",
+    "code": "J3",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.19,
+      -2.571,
+      -1.054
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j4-4",
+    "group": "arm-l",
+    "side": "左",
+    "name": "指炮炮管 4",
+    "code": "J4",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.642,
+      -3.149,
+      -1.054
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "arm-l-j2",
+    "group": "arm-l",
+    "side": "左",
+    "name": "拇指炮根节",
+    "code": "J2",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.19,
+      -2.571,
+      1.857
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "arm-l-j1",
+    "group": "arm-l",
+    "side": "左",
+    "name": "拇指炮管",
+    "code": "J1",
+    "qty": 1,
+    "step": 10,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.642,
+      -3.149,
+      1.857
+    ],
+    "joint": "通过上臂内轴连接肘关节，腕球扣入 PC6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-h22",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚底轴架",
+    "code": "H22",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.121,
+      0.346
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h29",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚掌连接座",
+    "code": "H29",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.259,
+      1.172
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-pc5",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚踝胶套",
+    "code": "PC5",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.583,
+      -1.163
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h26",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚掌连杆",
+    "code": "H26",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.391,
+      -0.372,
+      0.74
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h25",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚掌连杆",
+    "code": "H25",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.391,
+      -0.372,
+      0.74
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-g32",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚掌定位销",
+    "code": "G32",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.713,
+      -0.865,
+      1.389
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-a14",
+    "group": "leg-r",
+    "side": "右",
+    "name": "前掌鞋底",
+    "code": "A14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.31,
+      1.592
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-a18",
+    "group": "leg-r",
+    "side": "右",
+    "name": "后跟鞋底",
+    "code": "A18",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.31,
+      -1.592
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-a15",
+    "group": "leg-r",
+    "side": "右",
+    "name": "鞋尖防滑片",
+    "code": "A15",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.803,
+      2.06
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-d18",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚尖甲",
+    "code": "D18",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -0.071,
+      2.531
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-d19",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚跟上甲",
+    "code": "D19",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.29,
+      -1.697
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-h8",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚踝活塞",
+    "code": "H8",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.617,
+      0.273,
+      -1.559
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h14",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚踝枢轴",
+    "code": "H14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.955,
+      0.112,
+      0.713
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h9",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚面连杆",
+    "code": "H9",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.126,
+      0.181,
+      0.911
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h7",
+    "group": "leg-r",
+    "side": "右",
+    "name": "前踝液压杆",
+    "code": "H7",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.698,
+      1.526
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-g30",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚踝后支座",
+    "code": "G30",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.646,
+      0.649,
+      -1.112
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-d15",
+    "group": "leg-r",
+    "side": "右",
+    "name": "脚背隆起甲",
+    "code": "D15",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -0.023,
+      0.581,
+      2.698
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 转印 O · 脚背黄色倒三角"
+    ],
+    "transfer": [
+      "O"
+    ],
+    "markingPage": 19,
+    "inscription": "脚背黄色倒三角"
+  },
+  {
+    "key": "leg-r-h19",
+    "group": "leg-r",
+    "side": "右",
+    "name": "胫骨主梁",
+    "code": "H19",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.21,
+      -1.203
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f9",
+    "group": "leg-r",
+    "side": "右",
+    "name": "护膝支臂",
+    "code": "F9",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.285,
+      0.173,
+      1.498
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f15",
+    "group": "leg-r",
+    "side": "右",
+    "name": "后腿格栅",
+    "code": "F15",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.391,
+      -1.845
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-g29",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝关节缸体",
+    "code": "G29",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.821,
+      0.752,
+      -0.819
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h13",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝关节活塞",
+    "code": "H13",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.861,
+      0.917,
+      -0.795
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f7",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝关节侧板",
+    "code": "F7",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.5,
+      0.077,
+      0.178
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f8",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝关节侧板",
+    "code": "F8",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.5,
+      0.077,
+      0.178
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f13",
+    "group": "leg-r",
+    "side": "右",
+    "name": "大腿主轴",
+    "code": "F13",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.096,
+      1.155,
+      -0.167
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f16",
+    "group": "leg-r",
+    "side": "右",
+    "name": "股骨稳定板",
+    "code": "F16",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.241,
+      0.691,
+      -0.843
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f17",
+    "group": "leg-r",
+    "side": "右",
+    "name": "股骨侧撑",
+    "code": "F17",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.282,
+      0.513,
+      -0.88
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f14",
+    "group": "leg-r",
+    "side": "右",
+    "name": "大腿框架",
+    "code": "F14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.129,
+      0.421,
+      1.478
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-pc4",
+    "group": "leg-r",
+    "side": "右",
+    "name": "股骨胶套",
+    "code": "PC4",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      1.987,
+      0.661
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h5",
+    "group": "leg-r",
+    "side": "右",
+    "name": "髋关节半壳",
+    "code": "H5",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.267,
+      1.029,
+      -0.048
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h6",
+    "group": "leg-r",
+    "side": "右",
+    "name": "髋关节半壳",
+    "code": "H6",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.267,
+      1.029,
+      -0.048
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-pc12",
+    "group": "leg-r",
+    "side": "右",
+    "name": "髋部软胶套",
+    "code": "PC12",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      2.339,
+      -0.164
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-h12",
+    "group": "leg-r",
+    "side": "右",
+    "name": "髋部连接销",
+    "code": "H12",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.339,
+      1.732,
+      0.593
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f11",
+    "group": "leg-r",
+    "side": "右",
+    "name": "小腿内架",
+    "code": "F11",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.179,
+      0.239,
+      -0.393
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-f12",
+    "group": "leg-r",
+    "side": "右",
+    "name": "小腿内架",
+    "code": "F12",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.179,
+      0.239,
+      -0.393
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-d7",
+    "group": "leg-r",
+    "side": "右",
+    "name": "髋部侧盖",
+    "code": "D7",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.246,
+      1.644,
+      0
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-f10",
+    "group": "leg-r",
+    "side": "右",
+    "name": "护膝活动扣",
+    "code": "F10",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -0.052,
+      0.997,
+      1.829
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-r-d6",
+    "group": "leg-r",
+    "side": "右",
+    "name": "大腿后甲",
+    "code": "D6",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -0.088,
+      0.639,
+      -2.107
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-d5",
+    "group": "leg-r",
+    "side": "右",
+    "name": "大腿前甲",
+    "code": "D5",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -0.088,
+      0.639,
+      2.107
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-d16",
+    "group": "leg-r",
+    "side": "右",
+    "name": "胫部正甲",
+    "code": "D16",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.09,
+      2.356
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-d17",
+    "group": "leg-r",
+    "side": "右",
+    "name": "小腿后上甲",
+    "code": "D17",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.061,
+      -1.601
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-d22",
+    "group": "leg-r",
+    "side": "右",
+    "name": "内侧小腿甲",
+    "code": "D22",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      2.172,
+      -0.421,
+      -0.725
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-d21",
+    "group": "leg-r",
+    "side": "右",
+    "name": "外侧小腿甲",
+    "code": "D21",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -2.172,
+      -0.421,
+      -0.725
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-d23",
+    "group": "leg-r",
+    "side": "右",
+    "name": "后踝喇叭甲",
+    "code": "D23",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.651,
+      -2.17
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-r-d20",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝盖外甲",
+    "code": "D20",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.237,
+      2.276
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-r-a16",
+    "group": "leg-r",
+    "side": "右",
+    "name": "膝下黑色嵌片",
+    "code": "A16",
+    "qty": 1,
+    "step": 4,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.866,
+      2.528
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-h22",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚底轴架",
+    "code": "H22",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.121,
+      0.346
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h29",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚掌连接座",
+    "code": "H29",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.259,
+      1.172
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-pc5",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚踝胶套",
+    "code": "PC5",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.583,
+      -1.163
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h28",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚掌连杆",
+    "code": "H28",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.391,
+      -0.372,
+      0.74
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h27",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚掌连杆",
+    "code": "H27",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.391,
+      -0.372,
+      0.74
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-g33",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚掌定位销",
+    "code": "G33",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.713,
+      -0.865,
+      1.389
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-a14",
+    "group": "leg-l",
+    "side": "左",
+    "name": "前掌鞋底",
+    "code": "A14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.31,
+      1.592
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-a18",
+    "group": "leg-l",
+    "side": "左",
+    "name": "后跟鞋底",
+    "code": "A18",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.31,
+      -1.592
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-a15",
+    "group": "leg-l",
+    "side": "左",
+    "name": "鞋尖防滑片",
+    "code": "A15",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -1.803,
+      2.06
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-d18",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚尖甲",
+    "code": "D18",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      -0.071,
+      2.531
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-d19",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚跟上甲",
+    "code": "D19",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.29,
+      -1.697
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-h8",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚踝活塞",
+    "code": "H8",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.617,
+      0.273,
+      -1.559
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h14",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚踝枢轴",
+    "code": "H14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.955,
+      0.112,
+      0.713
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h10",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚面连杆",
+    "code": "H10",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.126,
+      0.181,
+      0.911
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h7",
+    "group": "leg-l",
+    "side": "左",
+    "name": "前踝液压杆",
+    "code": "H7",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.698,
+      1.526
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-g31",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚踝后支座",
+    "code": "G31",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.646,
+      0.649,
+      -1.112
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-d15",
+    "group": "leg-l",
+    "side": "左",
+    "name": "脚背隆起甲",
+    "code": "D15",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0.023,
+      0.581,
+      2.698
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 转印 O · 脚背黄色倒三角"
+    ],
+    "transfer": [
+      "O"
+    ],
+    "markingPage": 19,
+    "inscription": "脚背黄色倒三角"
+  },
+  {
+    "key": "leg-l-h19",
+    "group": "leg-l",
+    "side": "左",
+    "name": "胫骨主梁",
+    "code": "H19",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.21,
+      -1.203
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f9",
+    "group": "leg-l",
+    "side": "左",
+    "name": "护膝支臂",
+    "code": "F9",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.285,
+      0.173,
+      1.498
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f15",
+    "group": "leg-l",
+    "side": "左",
+    "name": "后腿格栅",
+    "code": "F15",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      0.391,
+      -1.845
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-g29",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝关节缸体",
+    "code": "G29",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -0.821,
+      0.752,
+      -0.819
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h13",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝关节活塞",
+    "code": "H13",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.861,
+      0.917,
+      -0.795
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f7",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝关节侧板",
+    "code": "F7",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.5,
+      0.077,
+      0.178
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f8",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝关节侧板",
+    "code": "F8",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.5,
+      0.077,
+      0.178
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f13",
+    "group": "leg-l",
+    "side": "左",
+    "name": "大腿主轴",
+    "code": "F13",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.096,
+      1.155,
+      -0.167
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f16",
+    "group": "leg-l",
+    "side": "左",
+    "name": "股骨稳定板",
+    "code": "F16",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      -1.241,
+      0.691,
+      -0.843
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f17",
+    "group": "leg-l",
+    "side": "左",
+    "name": "股骨侧撑",
+    "code": "F17",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      1.282,
+      0.513,
+      -0.88
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f14",
+    "group": "leg-l",
+    "side": "左",
+    "name": "大腿框架",
+    "code": "F14",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0.129,
+      0.421,
+      1.478
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-pc4",
+    "group": "leg-l",
+    "side": "左",
+    "name": "股骨胶套",
+    "code": "PC4",
+    "qty": 1,
+    "step": 3,
+    "page": 5,
+    "print": 9,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=5",
+    "dir": [
+      0,
+      1.987,
+      0.661
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h3",
+    "group": "leg-l",
+    "side": "左",
+    "name": "髋关节半壳",
+    "code": "H3",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.267,
+      1.029,
+      -0.048
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h4",
+    "group": "leg-l",
+    "side": "左",
+    "name": "髋关节半壳",
+    "code": "H4",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.267,
+      1.029,
+      -0.048
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-pc13",
+    "group": "leg-l",
+    "side": "左",
+    "name": "髋部软胶套",
+    "code": "PC13",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      2.339,
+      -0.164
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-h11",
+    "group": "leg-l",
+    "side": "左",
+    "name": "髋部连接销",
+    "code": "H11",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.339,
+      1.732,
+      0.593
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f11",
+    "group": "leg-l",
+    "side": "左",
+    "name": "小腿内架",
+    "code": "F11",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -1.179,
+      0.239,
+      -0.393
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-f12",
+    "group": "leg-l",
+    "side": "左",
+    "name": "小腿内架",
+    "code": "F12",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.179,
+      0.239,
+      -0.393
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-d7",
+    "group": "leg-l",
+    "side": "左",
+    "name": "髋部侧盖",
+    "code": "D7",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      1.246,
+      1.644,
+      0
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-f10",
+    "group": "leg-l",
+    "side": "左",
+    "name": "护膝活动扣",
+    "code": "F10",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0.052,
+      0.997,
+      1.829
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "leg-l-d6",
+    "group": "leg-l",
+    "side": "左",
+    "name": "大腿后甲",
+    "code": "D6",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0.088,
+      0.639,
+      -2.107
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-d5",
+    "group": "leg-l",
+    "side": "左",
+    "name": "大腿前甲",
+    "code": "D5",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0.088,
+      0.639,
+      2.107
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-d16",
+    "group": "leg-l",
+    "side": "左",
+    "name": "胫部正甲",
+    "code": "D16",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.09,
+      2.356
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-d17",
+    "group": "leg-l",
+    "side": "左",
+    "name": "小腿后上甲",
+    "code": "D17",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.061,
+      -1.601
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-d21",
+    "group": "leg-l",
+    "side": "左",
+    "name": "内侧小腿甲",
+    "code": "D21",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      -2.172,
+      -0.421,
+      -0.725
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-d22",
+    "group": "leg-l",
+    "side": "左",
+    "name": "外侧小腿甲",
+    "code": "D22",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      2.172,
+      -0.421,
+      -0.725
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-d23",
+    "group": "leg-l",
+    "side": "左",
+    "name": "后踝喇叭甲",
+    "code": "D23",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.651,
+      -2.17
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": []
+  },
+  {
+    "key": "leg-l-d20",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝盖外甲",
+    "code": "D20",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      1.237,
+      2.276
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "leg-l-a16",
+    "group": "leg-l",
+    "side": "左",
+    "name": "膝下黑色嵌片",
+    "code": "A16",
+    "qty": 1,
+    "step": 5,
+    "page": 7,
+    "print": 12,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=7",
+    "dir": [
+      0,
+      -0.866,
+      2.528
+    ],
+    "joint": "髋关节插入骨盆，足踝与小腿通过球头连接",
+    "markings": [
+      "印刷页 19 · 记号贴纸示意"
+    ]
+  },
+  {
+    "key": "shield-c14",
+    "group": "shield",
+    "side": "左",
+    "name": "环形观察口",
+    "code": "C14",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      1.186,
+      1.004
+    ],
+    "joint": "左臂肘盖下方，用 A9 扣住前臂，盾背可挂剑柄",
+    "inside": false,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "shield-c15",
+    "group": "shield",
+    "side": "左",
+    "name": "浅蓝盾底板",
+    "code": "C15",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.395,
+      0,
+      0.72
+    ],
+    "joint": "左臂肘盖下方，用 A9 扣住前臂，盾背可挂剑柄",
+    "inside": false,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "shield-b5",
+    "group": "shield",
+    "side": "左",
+    "name": "深蓝盾面",
+    "code": "B5",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      1.671,
+      0.083,
+      2.2
+    ],
+    "joint": "叠在 C15 正面，中央折脊对齐。转印贴 A 为两行白字与黄色徽记，B、C 分贴观察口两侧。",
+    "inside": false,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 A · B · C · PRINCIPALITY OF ZEON · 黄色徽记与观察口双弧",
+      "Dalong m120 贴标示例"
+    ],
+    "transfer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "markingPage": 19,
+    "inscription": "PRINCIPALITY OF ZEON · 黄色徽记与观察口双弧"
+  },
+  {
+    "key": "shield-a10",
+    "group": "shield",
+    "side": "左",
+    "name": "盾背框架",
+    "code": "A10",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      0.183,
+      -1.44
+    ],
+    "joint": "左臂肘盖下方，用 A9 扣住前臂，盾背可挂剑柄",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": [
+      "印刷页 19 · 转印 J · MS-07B · 盾背字样"
+    ],
+    "transfer": [
+      "J"
+    ],
+    "markingPage": 19,
+    "inscription": "MS-07B · 盾背字样"
+  },
+  {
+    "key": "shield-pc9",
+    "group": "shield",
+    "side": "左",
+    "name": "盾牌转轴胶套",
+    "code": "PC9",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -0.289,
+      -2.311
+    ],
+    "joint": "左臂肘盖下方，用 A9 扣住前臂，盾背可挂剑柄",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "shield-a9",
+    "group": "shield",
+    "side": "左",
+    "name": "前臂夹具",
+    "code": "A9",
+    "qty": 1,
+    "step": 12,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -0.839,
+      -2.911
+    ],
+    "joint": "左臂肘盖下方，用 A9 扣住前臂，盾背可挂剑柄",
+    "inside": true,
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "saber-a20",
+    "group": "saber",
+    "side": "",
+    "name": "剑柄与尾环",
+    "code": "A20",
+    "qty": 1,
+    "step": 13,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -1.704,
+      0
+    ],
+    "joint": "A12 装入 A19，收纳时仅把剑柄挂在盾背",
+    "estimatedMotion": "收纳随左臂，持剑随右臂，0–75°",
+    "markings": []
+  },
+  {
+    "key": "saber-a19",
+    "group": "saber",
+    "side": "",
+    "name": "护手与剑座",
+    "code": "A19",
+    "qty": 1,
+    "step": 13,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      0.337,
+      0.935
+    ],
+    "joint": "A12 装入 A19，收纳时仅把剑柄挂在盾背",
+    "estimatedMotion": "收纳随左臂，持剑随右臂，0–75°",
+    "markings": []
+  },
+  {
+    "key": "saber-a12",
+    "group": "saber",
+    "side": "",
+    "name": "透明橙剑刃",
+    "code": "A12",
+    "qty": 1,
+    "step": 13,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      2.113,
+      0
+    ],
+    "joint": "带槽根部套在 A19 上，透明橙色塑料",
+    "estimatedMotion": "收纳随左臂，持剑随右臂，0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 01",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.865,
+      -0.192,
+      0.261
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-2",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 02",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.921,
+      -0.223,
+      0.2625
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-3",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 03",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.977,
+      -0.254,
+      0.267
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-4",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 04",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.033,
+      -0.28500000000000003,
+      0.2745
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-5",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 05",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.089,
+      -0.316,
+      0.28500000000000003
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-6",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 06",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.145,
+      -0.347,
+      0.2985
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-7",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 07",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.201,
+      -0.378,
+      0.315
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-8",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 08",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.2570000000000001,
+      -0.40900000000000003,
+      0.3345
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-9",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 09",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.313,
+      -0.44,
+      0.357
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-10",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 10",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.369,
+      -0.47100000000000003,
+      0.3825
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-11",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 11",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.425,
+      -0.502,
+      0.41100000000000003
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-12",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 12",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.4809999999999999,
+      -0.5329999999999999,
+      0.4425
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-13",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 13",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.537,
+      -0.5640000000000001,
+      0.47700000000000004
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-14",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 14",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.593,
+      -0.595,
+      0.5145
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-15",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 15",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.649,
+      -0.626,
+      0.555
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-16",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 16",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.705,
+      -0.657,
+      0.5985
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-17",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 17",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.7610000000000001,
+      -0.688,
+      0.645
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-18",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 18",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.8170000000000002,
+      -0.7190000000000001,
+      0.6945000000000001
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-19",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 19",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.873,
+      -0.75,
+      0.747
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-20",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 20",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.929,
+      -0.7809999999999999,
+      0.8025
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-21",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 21",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -1.985,
+      -0.812,
+      0.861
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-22",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 22",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.041,
+      -0.843,
+      0.9225
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-23",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 23",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.097,
+      -0.8739999999999999,
+      0.987
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-24",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 24",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.153,
+      -0.905,
+      1.0545
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-25",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 25",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.209,
+      -0.9359999999999999,
+      1.125
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-26",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 26",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.265,
+      -0.9670000000000001,
+      1.1985000000000001
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-27",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 27",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.3209999999999997,
+      -0.998,
+      1.275
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-28",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 28",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.377,
+      -1.029,
+      1.3545000000000003
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-29",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 29",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.433,
+      -1.06,
+      1.4370000000000003
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-30",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 30",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.489,
+      -1.091,
+      1.5225
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-31",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 31",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.545,
+      -1.1219999999999999,
+      1.6109999999999998
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-32",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 32",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.601,
+      -1.153,
+      1.7025000000000001
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-33",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 33",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.657,
+      -1.184,
+      1.7970000000000002
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-34",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 34",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.713,
+      -1.2149999999999999,
+      1.8945000000000003
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-35",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 35",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.769,
+      -1.246,
+      1.995
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-36",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 36",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.825,
+      -1.277,
+      2.0985
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-37",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 37",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.8810000000000002,
+      -1.308,
+      2.205
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-38",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 38",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.9370000000000003,
+      -1.339,
+      2.3145000000000002
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-39",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 39",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -2.9930000000000003,
+      -1.3699999999999999,
+      2.427
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-40",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 40",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.0490000000000004,
+      -1.401,
+      2.5425000000000004
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-41",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 41",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.1050000000000004,
+      -1.432,
+      2.661
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-42",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 42",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.1610000000000005,
+      -1.4629999999999999,
+      2.7825
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-43",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 43",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.2169999999999996,
+      -1.494,
+      2.907
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i1-44",
+    "group": "rod",
+    "side": "右",
+    "name": "柔性鞭节 44",
+    "code": "I1",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.2729999999999997,
+      -1.525,
+      3.0345000000000004
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i10",
+    "group": "rod",
+    "side": "右",
+    "name": "鞭尖根节",
+    "code": "I10",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.3289999999999997,
+      -1.5559999999999998,
+      3.165
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i9",
+    "group": "rod",
+    "side": "右",
+    "name": "鞭尖中节",
+    "code": "I9",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.385,
+      -1.587,
+      3.2985
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i8",
+    "group": "rod",
+    "side": "右",
+    "name": "鞭尖前节",
+    "code": "I8",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.441,
+      -1.6179999999999999,
+      3.4350000000000005
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "rod-i7",
+    "group": "rod",
+    "side": "右",
+    "name": "鞭尖",
+    "code": "I7",
+    "qty": 1,
+    "step": 14,
+    "page": 9,
+    "print": 17,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -3.497,
+      -1.649,
+      3.5745000000000005
+    ],
+    "joint": "I1 两端以球窝逐节相扣，最后接到 I6",
+    "variant": "b",
+    "estimatedMotion": "肘部 0–75°",
+    "markings": []
+  },
+  {
+    "key": "accessories-e10",
+    "group": "accessories",
+    "side": "",
+    "name": "支架转接件",
+    "code": "E10",
+    "qty": 1,
+    "step": 11,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0,
+      -1.835,
+      0
+    ],
+    "joint": "插入骨盆下方，外接另售支架",
+    "inside": true,
+    "markings": []
+  },
+  {
+    "key": "accessories-c5",
+    "group": "accessories",
+    "side": "",
+    "name": "站姿人形 Ⅰ",
+    "code": "C5",
+    "qty": 1,
+    "step": 0,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      -0.91,
+      0,
+      0.767
+    ],
+    "joint": "自选展示人形，第 16 页提示可按喜好摆放，造型作简化处理",
+    "markings": []
+  },
+  {
+    "key": "accessories-c6",
+    "group": "accessories",
+    "side": "",
+    "name": "站姿人形 Ⅱ",
+    "code": "C6",
+    "qty": 1,
+    "step": 0,
+    "page": 9,
+    "print": 16,
+    "reference": "https://manual.bandai-hobby.net/pdf/840.pdf#page=9",
+    "dir": [
+      0.91,
+      0,
+      0.767
+    ],
+    "joint": "自选展示人形，第 16 页提示可按喜好摆放，造型作简化处理",
+    "markings": []
+  }
+]

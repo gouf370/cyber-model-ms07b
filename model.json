@@ -1,0 +1,25 @@
+{
+  "name": "古夫 Ver.2.0",
+  "original": "MG 1/100 MS-07B グフ Ver.2.0",
+  "id": "MS-07B",
+  "grade": "MG",
+  "scale": "1/100",
+  "edition": "Ver.2.0",
+  "product": "2054512",
+  "manual": "https://manual.bandai-hobby.net/pdf/840.pdf",
+  "listing": "https://manual.bandai-hobby.net/menus/detail/840",
+  "year": "2009.05",
+  "unit": "cm (approximate)",
+  "settingHeight": "18.2m · 印刷页 11，无量尺端点",
+  "manualId": 840,
+  "retailerJan": {
+    "amiami": "4543112587565",
+    "hobbysearch": "4573102615855"
+  },
+  "markingGuide": {
+    "filePage": 10,
+    "printedPage": 19,
+    "mapping": "src/transfers.js",
+    "notes": "docs/refinement.md"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "gouf-kit-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "markings": "node markings.js",
+    "check": "node verify.js",
+    "offline": "node build.js --offline",
+    "clearance": "node clearance.js",
+    "smoke": "node smoke.js",
+    "plates": "node plates.js",
+    "test": "npm run build && node build.js --offline --quick && npm run clearance && npm run picking && npm run markings && npm run glb && npm run smoke",
+    "picking": "node picking.js",
+    "glb": "node export.js"
+  },
+  "dependencies": {
+    "@fontsource/chakra-petch": "^6.0.1",
+    "esbuild": "0.25.10",
+    "lucide": "0.544.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "jsdom": "^26.1.0",
+    "pngjs": "^7.0.0",
+    "three-mesh-bvh": "^0.9.2"
+  }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101319">
+<meta name="description" content="对照万代 840 号说明书，查看 MG 1/100 古夫 Ver.2.0 的装配步骤、板件编号、内部结构与建模过程。">
+<title>MS-07B 古夫 Ver.2.0 · KIT LAB 模型拆解台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffb43c' d='M16 1L30 9 16 17 2 9ZM2 12L15 19V31L2 23ZM17 19L30 12V23L17 31Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="identity">
+  <button type="button" class="mobile iconBtn" data-do="panel" title="打开目录"><i data-i="Menu"></i></button>
+  <svg class="mark" viewBox="0 0 36 38" aria-hidden="true"><path d="M18 1 34 10 27 14 18 9 9 14 2 10Z M2 13 9 17 9 24 16.5 28.3V37L2 28.5Z M34 13 27 17V24L19.5 28.3V37L34 28.5Z M18 12 24.5 15.7 18 19.5 11.5 15.7Z M11.5 18.5 16.6 21.4V26L11.5 23Z M24.5 18.5 19.4 21.4V26L24.5 23Z" fill="currentColor"/></svg>
+  <strong>KIT<span>LAB</span></strong><span class="brandtext">模型拆解台</span>
+  </div>
+  <nav><button data-tab="catalog"><i data-i="Boxes"></i>拆解台</button><button data-tab="steps"><i data-i="ListOrdered"></i>拼装步骤</button><button data-tab="workflow"><i data-i="Workflow"></i>建模流程</button></nav>
+  <div class="links"><button data-do="export" title="导出当前可见零件为 GLB" aria-label="导出当前模型为 GLB"><i data-i="Download"></i><span>导出 GLB</span></button><button data-do="help" title="操作指南"><i data-i="CircleHelp"></i><span>操作指南</span></button><a class="manual" href="https://manual.bandai-hobby.net/pdf/840.pdf" target="_blank" rel="noopener" title="万代原版说明书 PDF"><i data-i="BookOpen"></i><span>原版说明书</span></a></div>
+</header>
+<div id="shell">
+  <div class="veil" data-do="panel"></div>
+  <aside id="sidebar">
+    <div id="sidebarHead"></div>
+    <div id="search"><label><i data-i="Search"></i><input type="search" id="query" placeholder="搜索部件、板号或转印号" aria-label="搜索部件、板号或转印号" autocomplete="off" spellcheck="false"><kbd>/</kbd></label></div>
+    <div id="rows"></div>
+    <div id="sideFoot"></div>
+  </aside>
+  <main>
+    <section id="work">
+      <div id="viewport">
+        <canvas id="ground"></canvas>
+        <canvas id="object" aria-label="古夫三维模型，拖动旋转，单击选取部件" tabindex="0"></canvas>
+        <canvas id="annotation" hidden></canvas>
+        <div id="empty" hidden>当前视图没有可见部件<button data-do="reset">恢复整机</button></div>
+        <div id="wait"><i data-i="Box"></i>正在装配模型…</div>
+      </div>
+      <div id="heading"></div>
+      <div class="compass">
+        <svg id="axis" viewBox="0 0 86 86" aria-label="模型坐标轴"></svg>
+        <button data-do="views" id="camera"><span>斜视</span><i data-i="ChevronDown"></i></button>
+      </div>
+      <div id="tools">
+        <button data-do="in" data-tip="放大  ＋" aria-label="放大"><i data-i="Plus"></i></button>
+        <button data-do="out" data-tip="缩小  －" aria-label="缩小"><i data-i="Minus"></i></button>
+        <button data-do="fit" data-tip="视图复位  F" aria-label="视图复位"><i data-i="Scan"></i></button>
+        <button data-do="pan" data-tip="平移" aria-label="平移"><i data-i="Hand"></i></button>
+        <hr>
+        <button data-do="motion" data-tip="机构与装备" aria-label="机构与装备"><i data-i="Settings2"></i></button>
+        <button data-do="finish" data-tip="材质与贴花" aria-label="材质与贴花"><i data-i="Paintbrush"></i></button>
+        <button data-do="full" data-tip="全屏" aria-label="全屏"><i data-i="Maximize"></i></button>
+      </div>
+      <section id="popup" hidden></section>
+      <div id="info" hidden></div>
+      <div id="deck">
+        <div id="studyDeck" role="group" aria-label="构造阶段" hidden></div>
+        <div id="progressbar">
+          <i data-i="Layers"></i><label for="explode">拆解程度</label>
+          <input id="explode" type="range" aria-label="拆解程度" min="0" max="100" value="0">
+          <output for="explode" id="value">0%</output>
+          <span class="bar"></span>
+          <button data-do="reset" title="重置全部"><i data-i="RotateCcw"></i>重置</button>
+        </div>
+      </div>
+      <div id="toast" hidden role="status"></div>
+    </section>
+    <footer>
+      <div id="modes">
+        <button data-mode="solid"><i data-i="Box"></i>实体</button>
+        <button data-mode="wire"><i data-i="Cuboid"></i>线框</button>
+        <button data-mode="frame"><i data-i="Bone"></i>内架</button>
+      </div>
+      <button class="gearBtn" data-do="gear"><i data-i="Shield"></i>装备 <span class="switch"></span></button>
+      <div class="legal"><div>说明书版权归万代所有，如有侵权请联系本站删除。</div><div>模型样例仅供参考，非精准 CAD 建模结果，不可直接用于 3D 打印。</div></div>
+    </footer>
+  </main>
+</div>
+<dialog id="help"></dialog>
+<div id="data" hidden><span id="engine"></span><span id="visible"></span></div>
+<script src="app.js"></script>
+</body>
+</html>
