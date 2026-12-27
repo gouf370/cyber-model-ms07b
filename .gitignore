@@ -1,0 +1,14 @@
+node_modules/
+artifacts/
+*.tar
+.DS_Store
+__pycache__/
+*.blend[0-9]*
+
+# Local hosting settings, credentials and generated work files
+.openai/
+.env
+.env.*
+!.env.example
+*.log
+*.blend
